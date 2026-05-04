@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Inquiry - SHI Cleaning</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#c6e7ff",
+                        "surface-bright": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e2e2e2",
+                        "primary": "#00695c",
+                        "surface-container-low": "#f4f3f3",
+                        "on-secondary-fixed": "#151f00",
+                        "inverse-primary": "#77d7c5",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#00201b",
+                        "inverse-surface": "#2f3131",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#c4f357",
+                        "background": "#f9f9f9",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#007eae",
+                        "secondary": "#4d6700",
+                        "surface-dim": "#dadad9",
+                        "outline-variant": "#bdc9c5",
+                        "surface": "#f9f9f9",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#3e4946",
+                        "on-background": "#1a1c1c",
+                        "tertiary-fixed-dim": "#82cfff",
+                        "outline": "#6e7a76",
+                        "primary-fixed-dim": "#77d7c5",
+                        "on-tertiary-container": "#fffeff",
+                        "on-primary-fixed-variant": "#005046",
+                        "primary-fixed": "#93f4e0",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#fafffc",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#108474",
+                        "surface-container": "#eeeeed",
+                        "secondary-fixed": "#c4f357",
+                        "inverse-on-surface": "#f1f1f0",
+                        "surface-tint": "#006b5d",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-fixed": "#001e2d",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#004c6b",
+                        "on-secondary-container": "#526d00",
+                        "tertiary": "#00648b",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-high": "#e8e8e8",
+                        "secondary-fixed-dim": "#a9d63c",
+                        "on-secondary-fixed-variant": "#394d00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "gutter": "24px",
+                        "sm": "12px",
+                        "margin": "32px",
+                        "xl": "80px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "lg": "48px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-bold": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "display-lg": ["56px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>body {
+    background-color: #f9f9f9
+    }
+.glass-panel {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px rgba(16, 132, 116, 0.05)
+    }
+.input-glass {
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    transition: all 0.2s ease
+    }
+.input-glass:focus {
+    border-color: #007eae;
+    box-shadow: 0 0 0 1px #007eae;
+    outline: none
+    }
+.bg-watermark {
+    background-image: url(https://lh3.googleusercontent.com/aida/ADBb0uiMJQDBA37nOte2Q7pFYUITnLv7Ywc4d3CdJvlZ_2nn-3tAjTpdQkftK8N-cJmV9VWmsvx7MnRWYGjOJSORwQwSeo978981efffLZi-a6qSQvvNVlkZSUBRnBr0OZtKJIWBdnFkTxgOXZk6t28wnDNJG6-IK1oqdHMC9kwo9Avb6HAZUxRj7HUq1nzpXpFiLMJ7VTepTlk-EWC-bVKANyoOVepmdZaNDB7Kh_8TVg0CU1qJ3esue0FRRyJ7AfvsxZ-WgNm4aQbkeQ);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    opacity: 0.03;
+    pointer-events: none
+    }</style>
+</head>
+<body class="text-on-background font-body-md min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Background Watermark -->
+<div aria-hidden="true" class="fixed inset-0 bg-watermark z-0" data-alt="A highly abstract, soft-focus corporate watermark background featuring stylized, flowing liquid dynamics and light reflections. The composition relies on extremely subtle, low-opacity teal and electric blue gradients floating on a bright white canvas. The mood is clean, professional, and refreshing, embodying the essence of pure water and advanced cleaning technology without drawing attention away from the foreground elements."></div>
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-zinc-950 docked full-width top-0 border-b border-zinc-100 dark:border-zinc-800 flat no shadows flex justify-between items-center w-full px-6 h-16 shadow-sm z-50 sticky transition-all duration-200">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-[#108474] dark:text-[#108474]" style="font-variation-settings: 'FILL' 1;">clean_hands</span>
+<span class="text-xl font-extrabold text-[#108474] tracking-tight">SHI Cleaning</span>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="font-plus-jakarta font-bold text-lg text-zinc-500 dark:text-zinc-400 hover:bg-zinc-50 dark:hover:bg-zinc-900 px-sm py-xs rounded-DEFAULT transition-all duration-200" href="#">Home</a>
+<a class="font-plus-jakarta font-bold text-lg text-zinc-500 dark:text-zinc-400 hover:bg-zinc-50 dark:hover:bg-zinc-900 px-sm py-xs rounded-DEFAULT transition-all duration-200" href="#">Products</a>
+<a class="font-plus-jakarta font-bold text-lg text-[#108474] font-bold hover:bg-zinc-50 dark:hover:bg-zinc-900 px-sm py-xs rounded-DEFAULT transition-all duration-200" href="#">Inquiry</a>
+<a class="font-plus-jakarta font-bold text-lg text-zinc-500 dark:text-zinc-400 hover:bg-zinc-50 dark:hover:bg-zinc-900 px-sm py-xs rounded-DEFAULT transition-all duration-200" href="#">About</a>
+</nav>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-all duration-200 active:scale-95 text-[#108474] dark:text-[#108474]">
+<span class="material-symbols-outlined">info</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-grow z-10 relative pt-lg pb-[100px] md:pb-lg px-gutter max-w-7xl mx-auto w-full">
+<!-- Header Section -->
+<div class="text-center mb-lg md:mb-xl">
+<h1 class="font-headline-lg text-headline-lg text-on-background mb-sm">Get in Touch</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Whether you need details on our industrial-strength formulas or want to place a bulk order, our team is ready to assist you.</p>
+</div>
+<!-- Layout Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-margin">
+<!-- Contact Info Hub (Left Column) -->
+<div class="lg:col-span-5 space-y-md">
+<div class="glass-panel rounded-xl p-md relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-fixed opacity-20 rounded-bl-full -mr-10 -mt-10 pointer-events-none"></div>
+<div class="flex items-start gap-md mb-md">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">support_agent</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-background mb-xs">Contact Sherin</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Your dedicated cleaning solutions specialist.</p>
+</div>
+</div>
+<div class="space-y-sm">
+<a class="flex items-center gap-sm p-sm rounded-lg hover:bg-surface-container-low transition-colors group" href="tel:+1234567890">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<span class="block font-label-bold text-label-bold text-on-surface-variant group-hover:text-primary transition-colors">Phone</span>
+<span class="block font-body-md text-body-md text-on-background">+1 (234) 567-890</span>
+</div>
+</a>
+<a class="flex items-center gap-sm p-sm rounded-lg hover:bg-surface-container-low transition-colors group" href="mailto:sherin@shicleaning.com">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<span class="block font-label-bold text-label-bold text-on-surface-variant group-hover:text-primary transition-colors">Email</span>
+<span class="block font-body-md text-body-md text-on-background">sherin@shicleaning.com</span>
+</div>
+</a>
+</div>
+</div>
+<!-- Image Feature -->
+<div class="rounded-xl overflow-hidden shadow-sm aspect-[1.56] relative glass-panel">
+<img alt="Professional cleaning environment" class="w-full h-full object-cover" data-alt="A pristine, highly organized commercial setting showcasing professional cleaning supplies arranged neatly on a reflective surface. The scene is bathed in bright, diffused natural light that emphasizes cleanliness and efficiency. The color palette features stark whites, sterile grays, and pops of vibrant, high-saturation electric blue and lime green from the product packaging. The mood is clinical, modern, and highly effective." src="https://lh3.googleusercontent.com/aida/ADBb0ugQAzmCSE6a1EeV-xdmzjKEMqKcwEMTLR-ekyQHwVP_SYSZUOV5yWVU2ZjFj51gwIxjL69zHn4J7PeEzeWAL7qsvG4yZNZifs-8908KENa-dqTz8XYCnsclPzB1g-3pn4CH457lUcE2LnlpFVgujWjznyMw3XPe4BZiCmOLMWtEPOcSOGd3VQpG5nhsY-1QW7XDMw3nE1fZpQqyvULu3IzcrlIics5bZLyhUw2cDT9p6GfgqU4TahHeryIzHR1nI0zPoe8tG6v4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-md">
+<div class="text-white">
+<span class="inline-block bg-secondary-container text-on-secondary-container px-2 py-1 rounded font-label-sm text-label-sm mb-xs">Global Shipping</span>
+<h3 class="font-headline-md text-headline-md">We deliver worldwide.</h3>
+</div>
+</div>
+</div>
+</div>
+<!-- Bulk Inquiry Form (Right Column) -->
+<div class="lg:col-span-7">
+<div class="glass-panel rounded-xl p-margin h-full border-t-4 border-t-primary-container">
+<div class="flex items-center justify-between mb-margin">
+<h2 class="font-headline-md text-headline-md text-on-background flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary-container">inventory_2</span>
+                            Bulk Inquiry Form
+                        </h2>
+</div>
+<form class="space-y-md">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface-variant mb-xs" for="firstName">First Name</label>
+<input class="input-glass w-full rounded-lg px-sm py-sm font-body-md text-body-md text-on-background focus:ring-tertiary-container focus:border-tertiary-container" id="firstName" placeholder="Jane" type="text"/>
+</div>
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface-variant mb-xs" for="lastName">Last Name</label>
+<input class="input-glass w-full rounded-lg px-sm py-sm font-body-md text-body-md text-on-background focus:ring-tertiary-container focus:border-tertiary-container" id="lastName" placeholder="Doe" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface-variant mb-xs" for="company">Company Name</label>
+<input class="input-glass w-full rounded-lg px-sm py-sm font-body-md text-body-md text-on-background focus:ring-tertiary-container focus:border-tertiary-container" id="company" placeholder="Your Business Inc." type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface-variant mb-xs" for="email">Business Email</label>
+<input class="input-glass w-full rounded-lg px-sm py-sm font-body-md text-body-md text-on-background focus:ring-tertiary-container focus:border-tertiary-container" id="email" placeholder="jane@business.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface-variant mb-xs" for="productInterest">Primary Interest</label>
+<select class="input-glass w-full rounded-lg px-sm py-sm font-body-md text-body-md text-on-background focus:ring-tertiary-container focus:border-tertiary-container" id="productInterest">
+<option>Industrial Degreasers</option>
+<option>Surface Sanitizers</option>
+<option>Eco-Friendly Glass Cleaner</option>
+<option>Bulk Hand Soap</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-bold text-label-bold text-on-surface-variant mb-xs" for="message">Inquiry Details &amp; Volume Requirements</label>
+<textarea class="input-glass w-full rounded-lg px-sm py-sm font-body-md text-body-md text-on-background focus:ring-tertiary-container focus:border-tertiary-container resize-none" id="message" placeholder="Please describe your needs..." rows="4"></textarea>
+</div>
+<div class="pt-sm">
+<button class="w-full bg-secondary text-on-secondary font-label-bold text-label-bold py-sm px-gutter rounded-lg hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors shadow-sm flex justify-center items-center gap-xs h-14 uppercase tracking-wide" type="button">
+                                Submit Inquiry
+                                <span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden bg-white/80 dark:bg-zinc-950/80 backdrop-blur-lg border-t border-zinc-100 dark:border-zinc-800 shadow-[0_-4px_12px_rgba(16,132,116,0.06)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-4 pb-4 docked full-width bottom-0 rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 opacity-70 hover:text-[#108474] dark:hover:text-[#108474] tap-highlight-transparent active:scale-90 transition-all w-16 group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">home</span>
+<span class="font-plus-jakarta text-[10px] font-semibold tracking-wide uppercase">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 opacity-70 hover:text-[#108474] dark:hover:text-[#108474] tap-highlight-transparent active:scale-90 transition-all w-16 group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">grid_view</span>
+<span class="font-plus-jakarta text-[10px] font-semibold tracking-wide uppercase">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#108474] dark:text-[#108474] scale-110 transition-transform hover:text-[#108474] dark:hover:text-[#108474] tap-highlight-transparent active:scale-90 transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">request_quote</span>
+<span class="font-plus-jakarta text-[10px] font-semibold tracking-wide uppercase">Inquiry</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 opacity-70 hover:text-[#108474] dark:hover:text-[#108474] tap-highlight-transparent active:scale-90 transition-all w-16 group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">eco</span>
+<span class="font-plus-jakarta text-[10px] font-semibold tracking-wide uppercase">About</span>
+</a>
+</nav>
+</body></html>

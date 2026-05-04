@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AeroClea Pro - Product Info</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "tertiary-fixed": "#c6e7ff",
+                "surface-bright": "#f9f9f9",
+                "error-container": "#ffdad6",
+                "surface-variant": "#e2e2e2",
+                "primary": "#00695c",
+                "surface-container-low": "#f4f3f3",
+                "on-secondary-fixed": "#151f00",
+                "inverse-primary": "#77d7c5",
+                "on-tertiary": "#ffffff",
+                "on-primary-fixed": "#00201b",
+                "inverse-surface": "#2f3131",
+                "surface-container-lowest": "#ffffff",
+                "secondary-container": "#c4f357",
+                "background": "#f9f9f9",
+                "error": "#ba1a1a",
+                "tertiary-container": "#007eae",
+                "secondary": "#4d6700",
+                "surface-dim": "#dadad9",
+                "outline-variant": "#bdc9c5",
+                "surface": "#f9f9f9",
+                "on-primary": "#ffffff",
+                "on-surface-variant": "#3e4946",
+                "on-background": "#1a1c1c",
+                "tertiary-fixed-dim": "#82cfff",
+                "outline": "#6e7a76",
+                "primary-fixed-dim": "#77d7c5",
+                "on-tertiary-container": "#fffeff",
+                "on-primary-fixed-variant": "#005046",
+                "primary-fixed": "#93f4e0",
+                "on-secondary": "#ffffff",
+                "on-primary-container": "#fafffc",
+                "on-error-container": "#93000a",
+                "primary-container": "#108474",
+                "surface-container": "#eeeeed",
+                "secondary-fixed": "#c4f357",
+                "inverse-on-surface": "#f1f1f0",
+                "surface-tint": "#006b5d",
+                "on-surface": "#1a1c1c",
+                "on-tertiary-fixed": "#001e2d",
+                "on-error": "#ffffff",
+                "on-tertiary-fixed-variant": "#004c6b",
+                "on-secondary-container": "#526d00",
+                "tertiary": "#00648b",
+                "surface-container-highest": "#e2e2e2",
+                "surface-container-high": "#e8e8e8",
+                "secondary-fixed-dim": "#a9d63c",
+                "on-secondary-fixed-variant": "#394d00"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "base": "8px",
+                "gutter": "24px",
+                "sm": "12px",
+                "margin": "32px",
+                "xl": "80px",
+                "xs": "4px",
+                "md": "24px",
+                "lg": "48px"
+        },
+        "fontFamily": {
+                "body-md": [
+                        "Plus Jakarta Sans"
+                ],
+                "body-lg": [
+                        "Plus Jakarta Sans"
+                ],
+                "label-bold": [
+                        "Plus Jakarta Sans"
+                ],
+                "headline-lg": [
+                        "Plus Jakarta Sans"
+                ],
+                "label-sm": [
+                        "Plus Jakarta Sans"
+                ],
+                "headline-md": [
+                        "Plus Jakarta Sans"
+                ],
+                "display-lg": [
+                        "Plus Jakarta Sans"
+                ]
+        },
+        "fontSize": {
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-bold": [
+                        "14px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-lg": [
+                        "56px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "800"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .active-glass-edge {
+            box-shadow: inset 0 0 0 1px rgba(0, 126, 174, 0.2); /* tertiary-container */
+        }
+        .ambient-shadow {
+            box-shadow: 0 4px 20px rgba(0, 105, 92, 0.05); /* primary */
+        }
+        .logo-shadow-bg {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 40vw;
+            color: rgba(0, 105, 92, 0.02);
+            font-weight: 900;
+            z-index: 0;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen relative overflow-x-hidden">
+<!-- Background Logo Shadow Effect -->
+<div class="logo-shadow-bg font-display-lg select-none">SHI</div>
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-teal-500/10 shadow-sm transition-all hover:bg-teal-50 dark:hover:bg-teal-900/30">
+<button class="text-[#108474] dark:text-teal-400 p-2 hover:opacity-80 hover:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-xl font-black text-[#108474] dark:text-teal-400 tracking-tighter font-['Plus_Jakarta_Sans']">SHI CLEANING</h1>
+<button class="text-[#108474] dark:text-teal-400 p-2 hover:opacity-80 hover:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</header>
+<main class="pt-[80px] pb-[100px] md:pb-margin px-4 md:px-gutter max-w-[1440px] mx-auto relative z-10">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-lg mb-xl items-center mt-md">
+<!-- Product Image -->
+<div class="relative rounded-xl overflow-hidden ambient-shadow glass-panel aspect-[4/5] md:aspect-square flex items-center justify-center bg-surface-container-lowest">
+<img alt="AeroClea Pro" class="w-2/3 h-auto object-contain mix-blend-multiply" data-alt="A studio product shot of a sleek, modern commercial cleaning bottle labeled 'AeroClea Pro'. The bottle is rendered in crisp white plastic with a bright teal and lime green label, featuring technical typography. The lighting is high-key, creating soft, clinical reflections on the curved surface, emphasizing a pristine, sterile environment. The background is a seamless, bright white infinity cove." src="https://lh3.googleusercontent.com/aida/ADBb0uiMJQDBA37nOte2Q7pFYUITnLv7Ywc4d3CdJvlZ_2nn-3tAjTpdQkftK8N-cJmV9VWmsvx7MnRWYGjOJSORwQwSeo978981efffLZi-a6qSQvvNVlkZSUBRnBr0OZtKJIWBdnFkTxgOXZk6t28wnDNJG6-IK1oqdHMC9kwo9Avb6HAZUxRj7HUq1nzpXpFiLMJ7VTepTlk-EWC-bVKANyoOVepmdZaNDB7Kh_8TVg0CU1qJ3esue0FRRyJ7AfvsxZ-WgNm4aQbkeQ"/>
+<!-- Badges -->
+<div class="absolute top-md left-md flex flex-col gap-sm">
+<span class="bg-secondary/50 text-on-secondary px-3 py-1 rounded-full font-label-sm backdrop-blur-sm border border-secondary/20">Eco-Certified</span>
+<span class="bg-tertiary/50 text-on-tertiary px-3 py-1 rounded-full font-label-sm backdrop-blur-sm border border-tertiary/20">Industrial Strength</span>
+</div>
+</div>
+<!-- Product Details -->
+<div class="flex flex-col">
+<h2 class="font-display-lg text-primary mb-sm">AeroClea Pro</h2>
+<p class="font-body-lg text-on-surface-variant mb-margin">The definitive solution for commercial-grade surface purification. Formulated for maximum efficacy without compromising environmental standards.</p>
+<!-- Key Features Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-md mb-margin">
+<div class="glass-panel p-sm rounded-lg flex flex-col items-center text-center ambient-shadow border border-surface-variant">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-base">
+<span class="material-symbols-outlined text-[24px]" data-icon="science">science</span>
+</div>
+<h3 class="font-label-bold text-on-surface mb-xs">Advanced Formula</h3>
+<p class="font-label-sm text-on-surface-variant">Penetrates deep grime</p>
+</div>
+<div class="glass-panel p-sm rounded-lg flex flex-col items-center text-center ambient-shadow active-glass-edge">
+<div class="w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center mb-base">
+<span class="material-symbols-outlined text-[24px]" data-icon="verified_user">verified_user</span>
+</div>
+<h3 class="font-label-bold text-on-surface mb-xs">99.9% Efficacy</h3>
+<p class="font-label-sm text-on-surface-variant">Hospital-grade sanitation</p>
+</div>
+<div class="glass-panel p-sm rounded-lg flex flex-col items-center text-center ambient-shadow border border-surface-variant">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-base">
+<span class="material-symbols-outlined text-[24px]" data-icon="eco">eco</span>
+</div>
+<h3 class="font-label-bold text-on-surface mb-xs">Eco-Certified</h3>
+<p class="font-label-sm text-on-surface-variant">Biodegradable agents</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Deep Dive Section -->
+<section class="mb-xl">
+<div class="relative w-full h-[300px] md:h-[400px] rounded-xl overflow-hidden mb-margin ambient-shadow">
+<img alt="Cleaning in action" class="w-full h-full object-cover" data-alt="A macro photograph showing a pristine, white commercial floor tile being wiped clean by a high-tech microfiber cloth. A glowing, translucent trail of sparkling liquid follows the path of the cloth, demonstrating the deep-cleaning action of the product. The lighting is crisp and cool, casting soft shadows that highlight the texture of the clean surface against the untouched area. The overall mood is incredibly sterile, efficient, and modern." src="https://lh3.googleusercontent.com/aida/ADBb0ugQAzmCSE6a1EeV-xdmzjKEMqKcwEMTLR-ekyQHwVP_SYSZUOV5yWVU2ZjFj51gwIxjL69zHn4J7PeEzeWAL7qsvG4yZNZifs-8908KENa-dqTz8XYCnsclPzB1g-3pn4CH457lUcE2LnlpFVgujWjznyMw3XPe4BZiCmOLMWtEPOcSOGd3VQpG5nhsY-1QW7XDMw3nE1fZpQqyvULu3IzcrlIics5bZLyhUw2cDT9p6GfgqU4TahHeryIzHR1nI0zPoe8tG6v4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-margin">
+<h3 class="font-headline-lg text-on-primary">Uncompromising Clean.</h3>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-margin">
+<div class="glass-panel p-md rounded-lg ambient-shadow">
+<h4 class="font-headline-md text-primary mb-sm">Application Specs</h4>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<span>Dilution Ratio: 1:64 for standard use, 1:32 for heavy duty.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<span>Dwell Time: 3 minutes for full sanitation efficacy.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<span>Surfaces: Non-porous hard surfaces, sealed concrete, tile.</span>
+</li>
+</ul>
+</div>
+<div class="glass-panel p-md rounded-lg ambient-shadow">
+<h4 class="font-headline-md text-primary mb-sm">Safety Profile</h4>
+<div class="h-2 w-full bg-surface-variant rounded-full mb-base overflow-hidden">
+<!-- Progress bar mimicking a safety rating -->
+<div class="h-full bg-gradient-to-r from-tertiary-fixed to-secondary-fixed w-[95%]"></div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-sm">AeroClea Pro achieves a Class 1 Safety Rating for commercial use when handled according to guidelines.</p>
+<div class="flex gap-sm">
+<span class="px-3 py-1 bg-surface-container rounded-md font-label-sm text-on-surface border border-outline-variant">Non-flammable</span>
+<span class="px-3 py-1 bg-surface-container rounded-md font-label-sm text-on-surface border border-outline-variant">Low VOC</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Bulk Inquiry Form -->
+<section class="max-w-2xl mx-auto glass-panel p-margin rounded-xl ambient-shadow border border-primary/10 relative overflow-hidden">
+<!-- Decorative background element -->
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<h2 class="font-headline-lg text-primary text-center mb-base relative z-10">Commercial Inquiry</h2>
+<p class="font-body-md text-center text-on-surface-variant mb-margin relative z-10">Request bulk pricing and technical documentation.</p>
+<form class="space-y-md relative z-10">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<div class="flex flex-col">
+<label class="font-label-bold text-on-surface mb-xs" for="name">Full Name / Company</label>
+<input class="bg-surface-container-low border border-outline-variant rounded-md px-3 py-2 font-body-md text-on-surface focus:outline-none focus:border-tertiary-container focus:ring-1 focus:ring-tertiary-container transition-colors" id="name" placeholder="e.g. Acme Cleaning Services" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-bold text-on-surface mb-xs" for="phone">Contact Phone</label>
+<input class="bg-surface-container-low border border-outline-variant rounded-md px-3 py-2 font-body-md text-on-surface focus:outline-none focus:border-tertiary-container focus:ring-1 focus:ring-tertiary-container transition-colors" id="phone" placeholder="(555) 123-4567" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="font-label-bold text-on-surface mb-xs" for="quantity">Estimated Monthly Volume (Gallons)</label>
+<select class="bg-surface-container-low border border-outline-variant rounded-md px-3 py-2 font-body-md text-on-surface focus:outline-none focus:border-tertiary-container focus:ring-1 focus:ring-tertiary-container transition-colors appearance-none" id="quantity">
+<option>10 - 50 Gallons</option>
+<option>50 - 200 Gallons</option>
+<option>200+ Gallons</option>
+</select>
+</div>
+<div class="flex items-center gap-base mt-sm">
+<div class="w-5 h-5 rounded bg-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px] text-on-secondary" data-icon="check">check</span>
+</div>
+<span class="font-label-sm text-on-surface-variant">Send me the Safety Data Sheet (SDS) via email.</span>
+</div>
+<button class="w-full bg-secondary text-on-secondary font-label-bold text-[16px] py-4 rounded-lg shadow-lg hover:bg-secondary/90 hover:shadow-xl transition-all transform hover:-translate-y-1 flex justify-center items-center gap-sm mt-margin" type="button">
+<span>Submit Inquiry</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-3 mb-safe bg-white/90 dark:bg-slate-950/90 backdrop-blur-lg rounded-t-2xl border-t border-teal-100 dark:border-teal-900 shadow-[0_-4px_20px_rgba(16,132,116,0.08)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-200 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home_app_logo">home_app_logo</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#108474] dark:text-teal-300 bg-teal-50 dark:bg-teal-900/40 rounded-xl px-3 py-1 scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="grid_view" data-weight="fill" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest">Catalog</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-200 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest">Featured</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-200 transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+</body></html>
